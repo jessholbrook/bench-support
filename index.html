@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bench Support</title>
+  <meta name="description" content="Support information for Bench, a private local-first iOS app for building a thoughtful professional talent bench.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #11191a;
+      --muted: #69706f;
+      --paper: #f7f3ec;
+      --card: #fffaf1;
+      --coral: #f55f43;
+      --moss: #71846a;
+      --line: rgba(17, 25, 26, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 36px;
+      box-shadow: 0 24px 80px rgba(17, 25, 26, 0.08);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(42px, 8vw, 72px);
+      line-height: 0.95;
+      letter-spacing: -0.06em;
+    }
+
+    h2 {
+      margin: 40px 0 12px;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    p { margin: 0 0 16px; }
+
+    a {
+      color: var(--coral);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 20px;
+      max-width: 620px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .card {
+      background: rgba(255, 250, 241, 0.72);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 20px;
+    }
+
+    .label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      color: var(--moss);
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 12px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    footer {
+      margin-top: 48px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="label">Bench Support</div>
+      <h1>Bench</h1>
+      <p class="tagline">A private, local-first iOS app for maintaining thoughtful judgment about your professional network.</p>
+
+      <div class="grid">
+        <article class="card">
+          <h2>Getting Help</h2>
+          <p>For support, bug reports, or feature requests, open an issue in the public support repository.</p>
+          <p><a href="https://github.com/jessholbrook/bench-support/issues">Open a support issue</a></p>
+        </article>
+
+        <article class="card">
+          <h2>Privacy</h2>
+          <p>Bench stores app data locally on your device. CSV imports are processed on-device and are not uploaded by Bench.</p>
+          <p><a href="privacy.html">Read the privacy policy</a></p>
+        </article>
+      </div>
+
+      <h2>Common Questions</h2>
+      <ul>
+        <li><strong>Does Bench require an account?</strong> No.</li>
+        <li><strong>Does Bench upload my contacts?</strong> No. CSV files are selected by you and processed on-device.</li>
+        <li><strong>Does Bench include analytics or ads?</strong> No.</li>
+        <li><strong>Where is my data stored?</strong> Locally on your device using SwiftData.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Copyright 2026 Jess Holbrook. Bench is currently in beta.</p>
+    </footer>
+  </main>
+</body>
+</html>
